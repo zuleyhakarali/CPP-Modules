@@ -62,14 +62,10 @@ void PhoneBook::find(void)
         std::string fir = for_trunc(directory[i].get_fir_n());
         std::string last = for_trunc(directory[i].get_last_n());
         std::string nick = for_trunc(directory[i].get_nick_n());
-        std::cout << std::right << std::setw(10) << i;
-        std::cout << "|";
-        std::cout << std::right << std::setw(10) << fir;
-        std::cout << "|";
-        std::cout << std::right << std::setw(10) << last;
-        std::cout << "|";
-        std::cout << std::right << std::setw(10) << nick;
-        std::cout << "|" << std::endl;
+        std::cout << std::right << std::setw(10) << i << "|";
+        std::cout << std::right << std::setw(10) << fir << "|";
+        std::cout << std::right << std::setw(10) << last << "|";
+        std::cout << std::right << std::setw(10) << nick << "|" << std::endl;
     }
 
     std::cout << "Which index do you want: ";
