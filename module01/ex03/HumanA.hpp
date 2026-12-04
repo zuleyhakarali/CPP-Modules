@@ -10,7 +10,7 @@ class HumanA {
         Weapon &w;
         std::string name;
     public:
-        void attack();
+        void attack(void);
         HumanA(std::string name, Weapon &w);
 };
 
