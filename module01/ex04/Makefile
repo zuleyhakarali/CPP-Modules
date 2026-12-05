@@ -2,7 +2,7 @@ NAME = sed
 CC = c++
 CFLAGS = -Wall -Wextra -Werror -std=c++98
 
-SRC = main.cpp
+SRC = main.cpp sed.cpp
 
 OBJS = $(SRC:.cpp=.o)
 
