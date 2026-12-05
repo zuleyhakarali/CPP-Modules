@@ -6,6 +6,6 @@ int main()
     z->announce();
     delete(z);
 
-    randomChump("faa");
+    randomChump("soo");
     return (0);
 }
