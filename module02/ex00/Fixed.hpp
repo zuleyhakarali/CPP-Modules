@@ -7,13 +7,14 @@
 class Fixed {
     private:
         int fixP;
-        static const int b; // 8 olacak
+        static const int bits = 8;
     public:
         Fixed();
-
+        Fixed(const Fixed &other);
+        Fixed &operator=(const Fixed &other);
         ~Fixed();
-        int getRawBits( void ) const; //returns the raw value of the fixed-point value.
-        void setRawBits( int const raw ); //sets the raw value of the fixed-point number.
+        int getRawBits(void) const;
+        void setRawBits(int const raw);
 };
 
 #endif
